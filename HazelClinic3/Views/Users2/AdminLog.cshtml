@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewBag.Title = "AdminLog";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Admin Dashboard</h1>
+
+<nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-secondary">
+    <div class="container">
+
+       
+        <div class="collapse navbar-collapse d-sm-inline-flex justify-content-between">
+            <ul class="navbar-nav flex-grow-1">
+
+                <li>@Html.ActionLink("View Users", "Index", "Users2", new { area = "" }, new { @class = "nav-brand" })</li>
+                <li>@Html.ActionLink("View Bookings", "Contact", "Home", new { area = "" }, new { @class = "nav-brand" })</li>
+                <li>@Html.ActionLink("View Appointments", "Register", "Users2", new { area = "" }, new { @class = "nav-brand" })</li>
+                <li>@Html.ActionLink("View Adoption Requests", "Login", "Users2", new { area = "" }, new { @class = "nav-brand" })</li>
+            </ul>
+        </div>
+    </div>
+</nav>
